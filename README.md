@@ -1,1 +1,2 @@
-# searchForAssociativeRules
+# Поиск ассоциативных правил
+ЕТ-128 Кобак С.А.
